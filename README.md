@@ -24,30 +24,39 @@
 Programming Languages ---------> |- Java (7, 8, 11, 17, 21) ----------> |- Java SE
                                  |                                      |- Jakarta EE 9 (EJB, JAX-RS, JAX-WS, JAAS)
                                  |- JavaScript / TypeScript ----------> |- Node.js / NestJS / Express
-                                 |- Python
+                                 |- Python | SQL | HTML5 / CSS3
 
-Frameworks --------------------> |- Backend --------------------------> |- Spring Boot (2, 3, 4) & Spring Cloud
-                                 |                                      |- Spring Cloud Kubernetes & Eureka
-                                 |                                      |- Spring Security (OAuth 2.1, JWT, LDAP)
-                                 |                                      |- Spring WebFlux & Apache Kafka
-                                 |                                      |- Spring Batch (Tasklet, Chunk, Flow)
+Frameworks & Architecture -----> |- Backend --------------------------> |- Spring Boot (2, 3, 4) & Spring Cloud
+                                 |                                      |- Spring Cloud (Eureka, Gateway, Config, Feign, Resilience4J)
+                                 |                                      |- Spring Cloud Kubernetes & LoadBalancer
+                                 |                                      |- Spring Security (OAuth 2.1, JWT, Keycloak, LDAP)
+                                 |                                      |- Spring Data JPA / Hibernate / MyBatis / JDBC
+                                 |                                      |- Spring WebFlux (Reactive) & GraphQL
+                                 |                                      |- Spring Batch (Tasklet, Chunk, Flow Execution)
+                                 |                                      |- Apache Kafka & RabbitMQ
+                                 |                                      |- RESTful / SOAP APIs & WebSockets
                                  |                                      |- Spring AI & MCP (AI Agents)
                                  |
                                  |- Frontend -------------------------> |- Angular (TypeScript & JS)
                                                                         |- React (Hooks, Context, Redux)
-                                                                        |- JSF / PrimeFaces / Thymeleaf / Bootstrap
+                                                                        |- JSF / PrimeFaces / JSP / Thymeleaf
+                                                                        |- Bootstrap & Chart.js
 
 Application Servers -----------> |- WildFly | Apache Tomcat | IBM WebSphere
 
-DevOps, Cloud & Tools ---------> |- Docker (Build, Compose, Volumes, DockerHub)
-                                 |- Kubernetes | Linux (Fedora) | Nginx
-                                 |- AWS (EC2, ECS, EKS, Lambda) | GCP
-                                 |- Maven | Git / GitHub / GitLab | SonarQube | Postman
+DevOps, Cloud & Security ------> |- Docker (Build, Compose, Volumes, DockerHub)
+                                 |- Kubernetes | Linux (Fedora) | Nginx | DevOps / SRE
+                                 |- AWS (EC2, ECS, EKS, Lambda) | Google Cloud Platform (GCP)
+                                 |- SonarQube | Fortify | AppScan
 
 Databases ---------------------> |- PostgreSQL [PgAdmin4] | MySQL [Workbench]
-                                 |- MS SQL Server | MongoDB | SQLite
+                                 |- MS SQL Server | MongoDB (Standard & Reactive) | SQLite
 
-IDEs & AI Tools ---------------> |- IntelliJ IDEA | VS Code | Eclipse | Claude | GitHub Copilot
+Testing, Build & QA -----------> |- Maven | JUnit 5 & Mockito | JMeter
+                                 |- Postman | Swagger | SoapUI | Git / GitHub / GitLab | Scrum
+
+IDEs & AI Tools ---------------> |- IntelliJ IDEA | VS Code | Eclipse (STS)
+                                 |- Claude | Antigravity | GitHub Copilot
 ```
 
 ---
@@ -63,7 +72,7 @@ Full-stack application with role-based access control (page and API consumption 
 - **Version 1 (Context/Provider):** [React Repo](https://github.com/AxelCCp/REACT_SPRING_MYSQL_2025/tree/master/app-react) · [Spring Repo](https://github.com/AxelCCp/REACT_SPRING_MYSQL_2025/tree/master/app) · [PDF Notes (Dropbox)](https://www.dropbox.com/scl/fi/4pz92onrui3ez383bi50u/NOTES_REACT_SPRING_CONTEXT_2025.pdf?rlkey=hov14l1dm25yhjxvgo1o2gwbi&st=a9k1vjyq&dl=0)
 
 <details>
-<summary><img src="https://img.shields.io/badge/PREVIEW_SCREENSHOTS-V1_Context_%26_V2_Redux-1F6FEB?style=flat-square" alt="Preview Screenshots (V1 Context & V2 Redux)" /></summary>
+<summary>🖼️ <b><code>PREVIEW SCREENSHOTS</code></b> — <i>V1 Context & V2 Redux (Click to expand)</i></summary>
 <br>
 <img src="https://github.com/AxelCCp/images-my-git/blob/master/react-spring-2025-redux.JPG" alt="React Redux Spring 2025">
 <br><br>
@@ -78,7 +87,7 @@ Full-stack integration consuming the [NASA Open APIs](https://api.nasa.gov/) Nea
 - **Links:** [Repository](https://github.com/AxelCCp/My_Asteroids-NeoWs_NASA)
 
 <details>
-<summary><img src="https://img.shields.io/badge/PREVIEW_SCREENSHOT-Click_to_expand-1F6FEB?style=flat-square" alt="Preview Screenshot" /></summary>
+<summary>🖼️ <b><code>PREVIEW SCREENSHOT</code></b> — <i>Click to expand</i></summary>
 <br>
 <img src="https://github.com/AxelCCp/images-my-git/blob/master/angular-spring-portfolio-2025.png" alt="NASA NeoWs Angular Spring">
 </details>
@@ -91,7 +100,7 @@ Complete distributed architecture implementing service discovery, centralized co
 - **Links:** [Microservices Repo](https://github.com/AxelCCp/Za2_MICROSERVICIOS) · [Config Server Repo](https://github.com/AxelCCp/Za2_SPRING_CLOUD-CONFIG-SERVER) · [Deployment Capture](https://github.com/AxelCCp/Za2_MICROSERVICIOS/blob/master/RESULTADO%20FINAL.png)
 
 <details>
-<summary><img src="https://img.shields.io/badge/PREVIEW_ARCHITECTURE-Containers_Diagram-1F6FEB?style=flat-square" alt="Preview Containers Architecture" /></summary>
+<summary>🖼️ <b><code>PREVIEW ARCHITECTURE</code></b> — <i>Containers Diagram (Click to expand)</i></summary>
 <br>
 <img src="https://github.com/AxelCCp/images-my-git/blob/master/micro-docker-containers.PNG" alt="Microservices Docker Containers">
 </details>
@@ -104,7 +113,7 @@ Student management microservices platform using shared library modules and gener
 - **Links:** [Backend Repo](https://github.com/AxelCCp/Za3_MICROSERVICIOS_ANGULAR_BACK) · [Architecture Result](https://github.com/AxelCCp/Za3_MICROSERVICIOS_ANGULAR_BACK/blob/master/RESULTADO_FINAL.jpg)
 
 <details>
-<summary><img src="https://img.shields.io/badge/PREVIEW_DIAGRAM-Microservices_Architecture-1F6FEB?style=flat-square" alt="Preview Architecture Diagram" /></summary>
+<summary>🖼️ <b><code>PREVIEW DIAGRAM</code></b> — <i>Microservices Architecture (Click to expand)</i></summary>
 <br>
 <img src="https://github.com/AxelCCp/images-my-git/blob/master/diagram-microservices-1.PNG" alt="Microservices Diagram">
 </details>
@@ -117,7 +126,7 @@ Full-stack business application for invoicing and user management.
 - **Links:** [Frontend Repo](https://github.com/AxelCCp/Za1_REGISTRO_USUARIOS-FRONTEND-ANGULAR) · [Backend Repo](https://github.com/AxelCCp/Za1_REGISTRO_USUARIOS-BACKEND) · [Result Capture](https://github.com/AxelCCp/Za1_REGISTRO_USUARIOS-FRONTEND-ANGULAR/blob/master/RESULTADO_FINAL.png)
 
 <details>
-<summary><img src="https://img.shields.io/badge/PREVIEW_SCREENSHOT-Click_to_expand-1F6FEB?style=flat-square" alt="Preview Screenshot" /></summary>
+<summary>🖼️ <b><code>PREVIEW SCREENSHOT</code></b> — <i>Click to expand</i></summary>
 <br>
 <img src="https://github.com/AxelCCp/images-my-git/blob/master/sistema-facturacion-ang.PNG" alt="Facturation System">
 </details>
@@ -130,7 +139,7 @@ RESTful API project modeling enterprise database relationships from code: `OneTo
 - **Links:** [Backend Repo](https://github.com/AxelCCp/spring-jpa-portfolio-/tree/master/a1_restful-hibernate)
 
 <details>
-<summary><img src="https://img.shields.io/badge/VIEW_DDL_SCHEMA-Hibernate_SQL-0891B2?style=flat-square" alt="View Generated Hibernate DDL Schema" /></summary>
+<summary>🗄️ <b><code>VIEW DDL SCHEMA</code></b> — <i>Hibernate SQL (Click to expand)</i></summary>
 
 ```sql
 Hibernate: create table addresses_t1 (number integer, id bigint not null auto_increment, country varchar(255), street varchar(255), zip_code varchar(255), primary key (id)) engine=InnoDB
@@ -203,7 +212,7 @@ Hibernate: alter table tbl_workers_productionstage add constraint FKdi4wcfgeeqi8
 | **Spring WebFlux** *(WIP)* | Reactive Programming & Backpressure | [Backend Repo](https://github.com/AxelCCp/Za5.-WEBFLUX) · [Capture](https://github.com/AxelCCp/Za5.-WEBFLUX/blob/master/A_ms-webflux-users-server/1.-RESULTADO_FINAL_CONTRAPRESION.png) |
 
 <details>
-<summary><img src="https://img.shields.io/badge/PREVIEW_SCREENSHOTS-Jakarta_EE_9_%26_React-1F6FEB?style=flat-square" alt="Preview Screenshots (Jakarta EE 9 & React Practices)" /></summary>
+<summary>🖼️ <b><code>PREVIEW SCREENSHOTS</code></b> — <i>Jakarta EE 9 & React Practices (Click to expand)</i></summary>
 <br>
 <img src="https://github.com/AxelCCp/images-my-git/blob/master/sistema-compras-jakarta9.PNG" alt="Jakarta EE 9 System">
 <br><br>
@@ -214,33 +223,26 @@ Hibernate: alter table tbl_workers_productionstage add constraint FKdi4wcfgeeqi8
 
 ## 🎓 Continuous Training & Study Repositories
 
-All course codebases, personal notes, and external documentation are organized below by platform. Click any badge below to expand its repositories.
+All course codebases, personal notes, and external documentation are organized below by platform.
 
 ### 📘 Coursera Specializations
 
-<details>
-<summary><img src="https://img.shields.io/badge/COURSERA-2_Completed_Study_Programs_(Click_to_expand)-0056D2?style=for-the-badge&logo=coursera&logoColor=white" alt="Coursera: 2 Completed Study Programs (Click to expand)" /></summary>
-
-<br>
+![Coursera](https://img.shields.io/badge/COURSERA-2_Completed_Study_Programs-0056D2?style=for-the-badge&logo=coursera&logoColor=white)
 
 | Program | Institution | Completed Courses | Link |
 | :--- | :--- | :--- | :---: |
 | **Google IT Support Professional Certificate** | Grow with Google | 1. Technical Support Fundamentals<br>2. The Bits and Bytes of Computer Networking<br>3. Operating Systems and You: Becoming a Power User<br>4. System Administration and IT Infrastructure Services<br>5. IT Security: Defense against the digital dark arts | [Program](https://www.coursera.org/professional-certificates/google-it-support) |
 | **Learn to Develop with Python** | Universidad Austral (Argentina) | 1. Introduction to programming with Python<br>2. Python data structures<br>3. Object oriented programming with Python<br>4. Management of databases with Python *(with VS Code)* | [Program](https://es.coursera.org/specializations/python-espanol) |
 
-</details>
-
-<br>
+---
 
 ### 📚 Udemy Courses
 
-<details>
-<summary><img src="https://img.shields.io/badge/UDEMY-20_Technical_Courses_%26_Updates_(Click_to_expand)-A435F0?style=for-the-badge&logo=udemy&logoColor=white" alt="Udemy: 20 Technical Courses & Updates (Click to expand)" /></summary>
-
-<br>
+![Udemy](https://img.shields.io/badge/UDEMY-21_Technical_Courses_%26_Updates-A435F0?style=for-the-badge&logo=udemy&logoColor=white)
 
 | Course | Focus / Stack | Repositories & Documentation | Hours |
 | :--- | :--- | :--- | :---: |
+| **Spring AI: Crea APIs Inteligentes con Spring Boot** | Spring AI, Spring Boot, Intelligent APIs, LLMs | [Course](https://www.udemy.com/course/springai-crea-apis-inteligentes-con-spring-boot/) · [Repo](https://github.com/AxelCCp/spring-ai) | `8h` |
 | **Curso completo de DevOps-SRE desde cero** | DevOps, SRE, Kubernetes | [Course](https://www.udemy.com/course/curso-completo-de-devops-sre-desde-cero/) · [Repo](https://github.com/AxelCCp/parte-kubernetes-curso-devops-) | `109.5h` |
 | **Microservicios con Spring Cloud y Apache Kafka** | Spring Cloud, Apache Kafka | [Course](https://www.udemy.com/course/microservicios-con-spring-cloud-y-apache-kafka/) · [Repo](https://github.com/AxelCCp/Kafka-Andres-Guzman) | `6.5h` |
 | **MCP Course for AI Agents: Claude, VSCode & Copilot** | MCP Servers, AI Assistants, Claude LLM, Copilot, JS/TS/Node | [Course](https://www.udemy.com/course/curso-de-mcp-para-agentes-de-ia-claude-vscode-y-github-copilot/) · [Repo](https://github.com/AxelCCp/MCP_para_Agentes_de_IA) | `8.5h` |
@@ -263,21 +265,16 @@ All course codebases, personal notes, and external documentation are organized b
 | **Complete Guide of JUnit & Mockito (Spring Boot Test)** | Unit & Integration Testing with JUnit 5, Mockito, Spring Boot Test | [Course](https://www.udemy.com/course/curso-completo-junit-mockito-spring-boot-test/) · [Repo](https://github.com/AxelCCp/junit5_y_mockito) | `15h` |
 
 <details>
-<summary><img src="https://img.shields.io/badge/PREVIEW_SCREENSHOT-Angular_17_%2B_Spring_Boot_3-1F6FEB?style=flat-square" alt="Preview: Angular 17 + Spring Boot 3 Developed Applications" /></summary>
+<summary>🖼️ <b><code>PREVIEW SCREENSHOT</code></b> — <i>Angular 17 + Spring Boot 3 Developed Applications (Click to expand)</i></summary>
 <br>
 <img src="https://github.com/AxelCCp/images-my-git/blob/master/angular17imgs.png" alt="Angular 17 Spring Boot 3 Apps">
 </details>
 
-</details>
-
-<br>
+---
 
 ### ▶️ YouTube Courses & Tutorials
 
-<details>
-<summary><img src="https://img.shields.io/badge/YOUTUBE-15_Playlists_%26_Technical_Deep--Dives_(Click_to_expand)-CC0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube: 15 Playlists & Technical Deep-Dives (Click to expand)" /></summary>
-
-<br>
+![YouTube](https://img.shields.io/badge/YOUTUBE-15_Playlists_%26_Technical_Deep--Dives-CC0000?style=for-the-badge&logo=youtube&logoColor=white)
 
 | Topic | Channel | Repositories & Notes |
 | :--- | :--- | :--- |
@@ -298,7 +295,7 @@ All course codebases, personal notes, and external documentation are organized b
 | **Python Complete Course** | Píldoras Informáticas | [Playlist](https://www.youtube.com/playlist?list=PLU8oAlHdN5BlvPxziopYZRd55pdqFwkeS) · [Repo](https://github.com/AxelCCp/PYTHON) |
 
 <details>
-<summary><img src="https://img.shields.io/badge/REFERENCE_NOTES-Architecture_%26_Design_Patterns-0891B2?style=flat-square" alt="Quick Architecture & Patterns Reference Notes" /></summary>
+<summary>📐 <b><code>REFERENCE NOTES</code></b> — <i>Architecture & Design Patterns (Click to expand)</i></summary>
 
 ```text
  ---> Marshalling ------------------------------------->    XML  <-------->  SOAP \
@@ -323,16 +320,11 @@ Design Patterns -----|------- Structural --------|- Adapter / Bridge / Composite
 ```
 </details>
 
-</details>
-
-<br>
+---
 
 ### 📦 In-Progress & Archived Studies
 
-<details>
-<summary><img src="https://img.shields.io/badge/ARCHIVED_%26_IN--PROGRESS-4_Additional_Course_Repos_(Click_to_expand)-475569?style=for-the-badge&logo=github&logoColor=white" alt="Archived & In-Progress: 4 Additional Course Repos (Click to expand)" /></summary>
-
-<br>
+![Archived](https://img.shields.io/badge/ARCHIVED_%26_IN--PROGRESS-4_Additional_Course_Repos-475569?style=for-the-badge&logo=github&logoColor=white)
 
 | Course | Focus | Links | Hours |
 | :--- | :--- | :--- | :---: |
@@ -342,9 +334,7 @@ Design Patterns -----|------- Structural --------|- Adapter / Bridge / Composite
 | **Programación en C de Cero a Experto** | C & Data Structures | [Course](https://www.udemy.com/course/programacion_en_c_desde_cero_a_experto/) · [Repo](https://github.com/AxelCCp/Programacion-en-C-de-Cero-a-Experto-con-Estructuras-de-Datos) | `49h` |
 
 <details>
-<summary><img src="https://img.shields.io/badge/PREVIEW_SCREENSHOT-jQuery_UI_Frontend-1F6FEB?style=flat-square" alt="Preview: jQuery UI Frontend Project" /></summary>
+<summary>🖼️ <b><code>PREVIEW SCREENSHOT</code></b> — <i>jQuery UI Frontend Project (Click to expand)</i></summary>
 <br>
 <img src="https://github.com/AxelCCp/images-my-git/blob/master/jqueryUI_css.jpg" alt="jQuery UI Project">
-</details>
-
 </details>
